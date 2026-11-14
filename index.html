@@ -19,7 +19,7 @@ title: Phast blog
     <li>
       <a href="{{ post.url }}">
         <span>{{ post.title }}</span>
-        <span class="post-date">{{ post.date | date: "%b %Y" }}</span>
+        <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
       </a>
     </li>
     {% endfor %}
