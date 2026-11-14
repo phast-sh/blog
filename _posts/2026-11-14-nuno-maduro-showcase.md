@@ -20,8 +20,8 @@ Thank you, Nuno!
 
 ## What happened next
 
-A lot more people tried Phast that week, and some ran into real bugs and took the time to report them.
-That's just amazing! And two are already fixed for the next release:
+A lot more people tried Phast that week, some ran into real bugs and took the time to report them.
+That's just amazing! Two are already fixed for the next release:
 
 - `barryvdh/laravel-debugbar` 4.x couldn't be resolved, because it lists itself under `replace` after its rename ([#26](https://github.com/phast-sh/phast/issues/26)).
 - The same project sometimes locked and sometimes failed, depending on the order Phast read packages in ([#27](https://github.com/phast-sh/phast/issues/27)).
