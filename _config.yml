@@ -6,6 +6,13 @@ permalink: /posts/:title/
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: https://phast.sh/assets/og.png
 
 exclude:
   - README.md
